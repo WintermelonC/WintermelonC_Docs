@@ -334,6 +334,12 @@ nav:
         - zju/elective_courses/computer_graphics/index.md
         - 1 Basics: zju/elective_courses/computer_graphics/ch1.md
         - 2 Raster: zju/elective_courses/computer_graphics/ch2.md
+        - 3 XForm: zju/elective_courses/computer_graphics/ch3.md
+        - 4 View: zju/elective_courses/computer_graphics/ch4.md
+        - 5 Hardware: zju/elective_courses/computer_graphics/ch5.md
+        - 6 Color: zju/elective_courses/computer_graphics/ch6.md
+        - 7 Hidden Line & Hidden Surface Removal: zju/elective_courses/computer_graphics/ch7.md
+        - 8 Illumination and Shading: zju/elective_courses/computer_graphics/ch8.md
     - 实践教学环节:
       - zju/practical_teaching/index.md
       - 课程综合实践Ⅰ: zju/practical_teaching/practical_course_1.md
