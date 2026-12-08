@@ -340,6 +340,9 @@ nav:
         - 6 Color: zju/elective_courses/computer_graphics/ch6.md
         - 7 Hidden Line & Hidden Surface Removal: zju/elective_courses/computer_graphics/ch7.md
         - 8 Illumination and Shading: zju/elective_courses/computer_graphics/ch8.md
+        - 9 Texture Mapping: zju/elective_courses/computer_graphics/ch9.md
+        - 10 Global Illumination: zju/elective_courses/computer_graphics/ch10.md
+        - 11 Solid Modeling: zju/elective_courses/computer_graphics/ch11.md
     - 实践教学环节:
       - zju/practical_teaching/index.md
       - 课程综合实践Ⅰ: zju/practical_teaching/practical_course_1.md
