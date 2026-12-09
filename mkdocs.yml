@@ -499,6 +499,28 @@ nav:
         - 5 深度理解: tools/mkdocs/material/ch5.md
   - 游戏:
     - games/index.md
+    - GAMES101:
+      - games/GAMES101/index.md
+      - 02 Review of Linear Algebra: games/GAMES101/ch2.md
+      - 03 Transformation: games/GAMES101/ch3.md
+      - '05 Rasterization 1: Triangles': games/GAMES101/ch5.md
+      - '06 Rasterization 2: Antialiasing and Z-Buffering': games/GAMES101/ch6.md
+      - '07 Shading 1: Illumination': games/GAMES101/ch7.md
+      - '08 Shading 2: Shading and Pipeline': games/GAMES101/ch8.md
+      - '09 Shading 3: Texture Mapping': games/GAMES101/ch9.md
+      # - '10 Geometry 1: Introduction': games/GAMES101/ch10.md
+      # - '11 Geometry 2: Curves and Surfaces': games/GAMES101/ch11.md
+      # - 12 Geometry 3: games/GAMES101/ch12.md
+      # - 13 Ray Tracing 1: games/GAMES101/ch13.md
+      # - 14 Ray Tracing 2: games/GAMES101/ch14.md
+      # - 15 Ray Tracing 3: games/GAMES101/ch15.md
+      # - 16 Ray Tracing 4: games/GAMES101/ch16.md
+      # - 17 Materials and Appearances: games/GAMES101/ch17.md
+      # - 18 Advanced Topics and Rendering: games/GAMES101/ch18.md
+      # - 19 Cameras, Lenses and Light Fields: games/GAMES101/ch19.md
+      # - 20 Color and Perception: games/GAMES101/ch20.md
+      # - 21 Animation 1: games/GAMES101/ch21.md
+      # - 22 Animation 2: games/GAMES101/ch22.md
     - demo: games/demo.md
 
 # 主题设置
