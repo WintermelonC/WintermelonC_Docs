@@ -508,8 +508,8 @@ nav:
       - '07 Shading 1: Illumination': games/GAMES101/ch7.md
       - '08 Shading 2: Shading and Pipeline': games/GAMES101/ch8.md
       - '09 Shading 3: Texture Mapping': games/GAMES101/ch9.md
-      # - '10 Geometry 1: Introduction': games/GAMES101/ch10.md
-      # - '11 Geometry 2: Curves and Surfaces': games/GAMES101/ch11.md
+      - '10 Geometry 1: Introduction': games/GAMES101/ch10.md
+      - '11 Geometry 2: Curves and Surfaces': games/GAMES101/ch11.md
       # - 12 Geometry 3: games/GAMES101/ch12.md
       # - 13 Ray Tracing 1: games/GAMES101/ch13.md
       # - 14 Ray Tracing 2: games/GAMES101/ch14.md
