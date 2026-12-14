@@ -512,15 +512,12 @@ nav:
       - '11 Geometry 2: Curves and Surfaces': games/GAMES101/ch11.md
       - 12 Geometry 3: games/GAMES101/ch12.md
       - 13 Ray Tracing 1: games/GAMES101/ch13.md
-      # - 14 Ray Tracing 2: games/GAMES101/ch14.md
-      # - 15 Ray Tracing 3: games/GAMES101/ch15.md
-      # - 16 Ray Tracing 4: games/GAMES101/ch16.md
-      # - 17 Materials and Appearances: games/GAMES101/ch17.md
-      # - 18 Advanced Topics and Rendering: games/GAMES101/ch18.md
-      # - 19 Cameras, Lenses and Light Fields: games/GAMES101/ch19.md
-      # - 20 Color and Perception: games/GAMES101/ch20.md
-      # - 21 Animation 1: games/GAMES101/ch21.md
-      # - 22 Animation 2: games/GAMES101/ch22.md
+      - 14 Ray Tracing 2: games/GAMES101/ch14.md
+      - 15 Ray Tracing 3: games/GAMES101/ch15.md
+      - 16 Ray Tracing 4: games/GAMES101/ch16.md
+      - 17 Materials and Appearances: games/GAMES101/ch17.md
+      - 18 Advanced Topics and Rendering: games/GAMES101/ch18.md
+      - 19 Cameras, Lenses and Light Fields: games/GAMES101/ch19.md
     - demo: games/demo.md
 
 # 主题设置
