@@ -18,7 +18,7 @@
         <link rel="prev" href="../ch12/">
       
       
-        <link rel="next" href="../../demo/">
+        <link rel="next" href="../ch14/">
       
       
         
@@ -16613,6 +16613,18 @@
       
         
       
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
     
     
     
@@ -17121,10 +17133,416 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#2-Whitted-Style-Ray-Tracing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2 Whitted-Style Ray Tracing
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2 Whitted-Style Ray Tracing">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21-核心思想" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 核心思想
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22-递归算法" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 递归算法
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#23-反射方向" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3 反射方向
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#24-折射方向与-Snell-定律" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.4 折射方向与 Snell 定律
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#25-光线与物体的求交" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.5 光线与物体的求交
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2.5 光线与物体的求交">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#251-球" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.5.1 球
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#252-平面" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.5.2 平面
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#253-三角形" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.5.3 三角形
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#26-光线数量与复杂度" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.6 光线数量与复杂度
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#27-Whitted-模型的局限" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.7 Whitted 模型的局限
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#28-常见错误" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.8 常见错误
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-Bounding-Volumes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3 Bounding Volumes
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3 Bounding Volumes">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-为什么需要包围体" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 为什么需要包围体
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-AABB轴对齐包围盒" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 AABB：轴对齐包围盒
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33-用-slab-法求交" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3 用 slab 法求交
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#34-一次具体计算" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4 一次具体计算
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#35-包围盒在渲染中的用途" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.5 包围盒在渲染中的用途
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#36-正确性与紧度的折中" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.6 正确性与紧度的折中
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#37-常见错误" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.7 常见错误
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
     </ul>
   
 </nav>
       
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ch14/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    14 Ray Tracing 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ch15/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    15 Ray Tracing 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ch16/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    16 Ray Tracing 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ch17/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    17 Materials and Appearances
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ch18/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    18 Advanced Topics and Rendering
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ch19/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    19 Cameras, Lenses and Light Fields
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -17304,6 +17722,244 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#2-Whitted-Style-Ray-Tracing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2 Whitted-Style Ray Tracing
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2 Whitted-Style Ray Tracing">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21-核心思想" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 核心思想
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22-递归算法" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 递归算法
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#23-反射方向" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3 反射方向
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#24-折射方向与-Snell-定律" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.4 折射方向与 Snell 定律
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#25-光线与物体的求交" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.5 光线与物体的求交
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2.5 光线与物体的求交">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#251-球" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.5.1 球
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#252-平面" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.5.2 平面
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#253-三角形" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.5.3 三角形
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#26-光线数量与复杂度" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.6 光线数量与复杂度
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#27-Whitted-模型的局限" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.7 Whitted 模型的局限
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#28-常见错误" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.8 常见错误
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-Bounding-Volumes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3 Bounding Volumes
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3 Bounding Volumes">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-为什么需要包围体" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 为什么需要包围体
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-AABB轴对齐包围盒" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 AABB：轴对齐包围盒
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33-用-slab-法求交" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3 用 slab 法求交
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#34-一次具体计算" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4 一次具体计算
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#35-包围盒在渲染中的用途" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.5 包围盒在渲染中的用途
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#36-正确性与紧度的折中" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.6 正确性与紧度的折中
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#37-常见错误" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.7 常见错误
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -17450,10 +18106,12 @@ z_{map}(x, y) = \text{沿光源视线方向的最浅深度}
 <p><strong>第二趟：正常渲染并做比较</strong></p>
 <ol>
 <li>从相机视角正常渲染场景</li>
-<li>对每个片元 <span class="arithmatex">\(p\)</span>，把它的世界坐标变换到**光源的裁剪空间**，得到它在 shadow map 上的位置 <span class="arithmatex">\(p'\)</span> 与它到光源的深度 <span class="arithmatex">\(d\)</span></li>
-<li>比较 <span class="arithmatex">\(d\)</span> 与 <span class="arithmatex">\(z_{map}(p')\)</span>：</li>
+<li>对每个片元 <span class="arithmatex">\(p\)</span>，把它的世界坐标变换到 <strong>光源的裁剪空间</strong>，得到它在 shadow map 上的位置 <span class="arithmatex">\(p'\)</span> 与它到光源的深度 <span class="arithmatex">\(d\)</span></li>
+<li>比较 <span class="arithmatex">\(d\)</span> 与 <span class="arithmatex">\(z_{map}(p')\)</span>：<ul>
 <li><span class="arithmatex">\(d\)</span> 更大（更远）：说明从光源看，<span class="arithmatex">\(p\)</span> 被别的东西挡住了 → <strong>在阴影里</strong></li>
 <li><span class="arithmatex">\(d\)</span> 约等于 <span class="arithmatex">\(z_{map}\)</span>：<span class="arithmatex">\(p\)</span> 就是光源看到的那一层表面 → <strong>可见</strong></li>
+</ul>
+</li>
 </ol>
 <div class="arithmatex">\[
 V(p) =
@@ -17608,6 +18266,316 @@ V(p) = \frac{1}{N}\sum_{k=1}^{N} \Big[\, d(p) \le z_{map}(p' + \Delta_k) + \vare
 <li><strong>忘记处理视锥外区域</strong>：片元落在 shadow map 之外时应视为“被照亮”，而不是“在阴影中”</li>
 <li><strong>点光源只渲一张</strong>：点光源需要六个方向，单张 shadow map 无法覆盖全空间</li>
 </ul>
+<h2 id="2-Whitted-Style-Ray-Tracing">2 Whitted-Style Ray Tracing<a class="headerlink" href="#2-Whitted-Style-Ray-Tracing" title="Permanent link">&para;</a></h2>
+<h3 id="21-核心思想">2.1 核心思想<a class="headerlink" href="#21-核心思想" title="Permanent link">&para;</a></h3>
+<p>Turner Whitted 在 1980 年提出的递归光线追踪，思路与光栅化完全相反：</p>
+<blockquote>
+<p>光栅化是“<strong>把物体投影到屏幕上</strong>”，光线追踪是“<strong>从眼睛发射光线去问场景</strong>”</p>
+</blockquote>
+<p>流程：</p>
+<ol>
+<li>从相机出发，对屏幕上的每个像素发一条 <strong>主光线（primary ray）</strong></li>
+<li>求这条光线与场景中所有物体的最近交点</li>
+<li>在交点处：<ul>
+<li>向每个光源发一条 <strong>阴影光线（shadow ray）</strong>，判断该点是否被遮挡</li>
+<li>若材质有反射，沿反射方向发 <strong>次级光线（secondary ray）</strong>，递归追踪</li>
+<li>若材质透明，沿折射方向发 <strong>次级光线</strong>，递归追踪</li>
+</ul>
+</li>
+<li>把“局部着色 + 反射颜色 + 折射颜色”加权相加</li>
+</ol>
+<div class="arithmatex">\[
+L = L_{\text{local}} + k_r L_{\text{reflect}} + k_t L_{\text{refract}}
+\]</div>
+<p>其中 <span class="arithmatex">\(L_{\text{local}}\)</span> 就是前面章节的 Blinn-Phong（漫反射 + 镜面 + 环境光），只是把可见性交给 shadow ray 决定</p>
+<h3 id="22-递归算法">2.2 递归算法<a class="headerlink" href="#22-递归算法" title="Permanent link">&para;</a></h3>
+<div class="language-cpp highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1"> 1</a></span>
+<span class="normal"><a href="#__codelineno-0-2"> 2</a></span>
+<span class="normal"><a href="#__codelineno-0-3"> 3</a></span>
+<span class="normal"><a href="#__codelineno-0-4"> 4</a></span>
+<span class="normal"><a href="#__codelineno-0-5"> 5</a></span>
+<span class="normal"><a href="#__codelineno-0-6"> 6</a></span>
+<span class="normal"><a href="#__codelineno-0-7"> 7</a></span>
+<span class="normal"><a href="#__codelineno-0-8"> 8</a></span>
+<span class="normal"><a href="#__codelineno-0-9"> 9</a></span>
+<span class="normal"><a href="#__codelineno-0-10">10</a></span>
+<span class="normal"><a href="#__codelineno-0-11">11</a></span>
+<span class="normal"><a href="#__codelineno-0-12">12</a></span>
+<span class="normal"><a href="#__codelineno-0-13">13</a></span>
+<span class="normal"><a href="#__codelineno-0-14">14</a></span>
+<span class="normal"><a href="#__codelineno-0-15">15</a></span>
+<span class="normal"><a href="#__codelineno-0-16">16</a></span>
+<span class="normal"><a href="#__codelineno-0-17">17</a></span>
+<span class="normal"><a href="#__codelineno-0-18">18</a></span>
+<span class="normal"><a href="#__codelineno-0-19">19</a></span>
+<span class="normal"><a href="#__codelineno-0-20">20</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1"></a><span class="n">trace</span><span class="p">(</span><span class="n">origin</span><span class="p">,</span><span class="w"> </span><span class="n">dir</span><span class="p">,</span><span class="w"> </span><span class="n">depth</span><span class="p">)</span><span class="o">:</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2"></a><span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="n">depth</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="n">MAX_DEPTH</span><span class="o">:</span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3"></a><span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">background</span>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4"></a>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5"></a><span class="w">    </span><span class="n">hit</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">intersect_scene</span><span class="p">(</span><span class="n">origin</span><span class="p">,</span><span class="w"> </span><span class="n">dir</span><span class="p">)</span><span class="w">      </span><span class="c1">// 最近交点</span>
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6"></a><span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="n">hit</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">none</span><span class="o">:</span>
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7"></a><span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">background</span>
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8"></a>
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9"></a><span class="w">    </span><span class="n">color</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">ambient</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">local_shading</span><span class="p">(</span><span class="n">hit</span><span class="p">,</span><span class="w"> </span><span class="n">lights</span><span class="p">,</span><span class="w"> </span><span class="n">shadow_rays</span><span class="p">)</span>
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10"></a>
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11"></a><span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="n">hit</span><span class="p">.</span><span class="n">material</span><span class="p">.</span><span class="n">reflective</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">0</span><span class="o">:</span>
+</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12"></a><span class="w">        </span><span class="n">r</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">reflect</span><span class="p">(</span><span class="n">dir</span><span class="p">,</span><span class="w"> </span><span class="n">hit</span><span class="p">.</span><span class="n">normal</span><span class="p">)</span>
+</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13"></a><span class="w">        </span><span class="n">color</span><span class="w"> </span><span class="o">+=</span><span class="w"> </span><span class="n">hit</span><span class="p">.</span><span class="n">material</span><span class="p">.</span><span class="n">reflective</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">trace</span><span class="p">(</span><span class="n">hit</span><span class="p">.</span><span class="n">point</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">eps</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">n</span><span class="p">,</span><span class="w"> </span><span class="n">r</span><span class="p">,</span><span class="w"> </span><span class="n">depth</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">)</span>
+</span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14"></a>
+</span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15"></a><span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="n">hit</span><span class="p">.</span><span class="n">material</span><span class="p">.</span><span class="n">transparent</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">0</span><span class="o">:</span>
+</span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16"></a><span class="w">        </span><span class="n">t</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">refract</span><span class="p">(</span><span class="n">dir</span><span class="p">,</span><span class="w"> </span><span class="n">hit</span><span class="p">.</span><span class="n">normal</span><span class="p">,</span><span class="w"> </span><span class="n">eta_i</span><span class="p">,</span><span class="w"> </span><span class="n">eta_t</span><span class="p">)</span>
+</span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17"></a><span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="n">t</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="n">none</span><span class="o">:</span><span class="w">                        </span><span class="c1">// 全内反射时无折射光线</span>
+</span><span id="__span-0-18"><a id="__codelineno-0-18" name="__codelineno-0-18"></a><span class="w">            </span><span class="n">color</span><span class="w"> </span><span class="o">+=</span><span class="w"> </span><span class="n">hit</span><span class="p">.</span><span class="n">material</span><span class="p">.</span><span class="n">transparent</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">trace</span><span class="p">(</span><span class="n">hit</span><span class="p">.</span><span class="n">point</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">eps</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">n</span><span class="p">,</span><span class="w"> </span><span class="n">t</span><span class="p">,</span><span class="w"> </span><span class="n">depth</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">)</span>
+</span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19"></a>
+</span><span id="__span-0-20"><a id="__codelineno-0-20" name="__codelineno-0-20"></a><span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">color</span>
+</span></code></pre></div></td></tr></table></div>
+<p>几个关键点：</p>
+<ul>
+<li><strong><span class="arithmatex">\(\varepsilon\)</span> 偏移</strong>：从交点出发必须沿法线挪开一点，否则光线会与自身表面相交（自相交，表现为黑点或噪点）</li>
+<li><strong>最大递归深度</strong>：每层都可能分出多条光线，光线数随深度 <strong>指数增长</strong>，必须截断</li>
+<li><strong>最近交点</strong>：一条光线可能穿过多个物体，只取 <span class="arithmatex">\(t &gt; 0\)</span> 的最小值</li>
+</ul>
+<h3 id="23-反射方向">2.3 反射方向<a class="headerlink" href="#23-反射方向" title="Permanent link">&para;</a></h3>
+<p>反射向量由入射方向与法线决定：</p>
+<div class="arithmatex">\[
+\vec{r} = \vec{d} - 2(\vec{d}\cdot\vec{n})\,\vec{n}
+\]</div>
+<p>直观理解：把 <span class="arithmatex">\(\vec{d}\)</span> 沿法线方向“翻折”。若 <span class="arithmatex">\(\vec{d}\)</span> 是单位向量、<span class="arithmatex">\(\vec{n}\)</span> 是单位法线，则 <span class="arithmatex">\(\vec r\)</span> 也是单位向量</p>
+<h3 id="24-折射方向与-Snell-定律">2.4 折射方向与 Snell 定律<a class="headerlink" href="#24-折射方向与-Snell-定律" title="Permanent link">&para;</a></h3>
+<p>光线穿过介质界面时满足 Snell 定律：</p>
+<div class="arithmatex">\[
+\eta_i \sin\theta_i = \eta_t \sin\theta_t
+\]</div>
+<p>其中 <span class="arithmatex">\(\eta_i\)</span>、<span class="arithmatex">\(\eta_t\)</span> 是入射侧与透射侧的折射率（空气 <span class="arithmatex">\(\approx 1.0\)</span>，水 <span class="arithmatex">\(\approx 1.33\)</span>，玻璃 <span class="arithmatex">\(\approx 1.5\)</span>）</p>
+<p>折射方向的向量形式为</p>
+<div class="arithmatex">\[
+\vec{t} = \frac{\eta_i}{\eta_t}\vec{d}
++ \left(\frac{\eta_i}{\eta_t}\cos\theta_i - \cos\theta_t\right)\vec{n}
+\]</div>
+<p><strong>当 <span class="arithmatex">\(\sin\theta_t &gt; 1\)</span> 时无解</strong>，说明发生 <strong>全内反射（total internal reflection）</strong>：光线全部反射回去，没有折射光线（水中的气泡、玻璃边缘的“银色”就是它）</p>
+<p><strong>Fresnel 效应</strong>：反射与折射的比例随入射角变化，掠射角下几乎全反射。工程上用 Schlick 近似：</p>
+<div class="arithmatex">\[
+F \approx F_0 + (1 - F_0)(1 - \cos\theta)^{5}
+\]</div>
+<p>这也解释了为什么水面远处更像镜子、近处更透明</p>
+<h3 id="25-光线与物体的求交">2.5 光线与物体的求交<a class="headerlink" href="#25-光线与物体的求交" title="Permanent link">&para;</a></h3>
+<h4 id="251-球">2.5.1 球<a class="headerlink" href="#251-球" title="Permanent link">&para;</a></h4>
+<p>设光线 <span class="arithmatex">\(\vec{o} + t\vec{d}\)</span>、球心 <span class="arithmatex">\(\vec c\)</span>、半径 <span class="arithmatex">\(R\)</span>：</p>
+<div class="arithmatex">\[
+\left\|\vec{o} + t\vec{d} - \vec{c}\right\|^{2} = R^{2}
+\]</div>
+<p>展开成关于 <span class="arithmatex">\(t\)</span> 的二次方程</p>
+<div class="arithmatex">\[
+a t^{2} + b t + c = 0,\quad
+a = \vec{d}\cdot\vec{d},\ \
+b = 2\vec{d}\cdot(\vec{o} - \vec{c}),\ \
+c = \left\|\vec{o} - \vec{c}\right\|^{2} - R^{2}
+\]</div>
+<p>判别式 <span class="arithmatex">\(\Delta = b^2 - 4ac\)</span>：</p>
+<ul>
+<li><span class="arithmatex">\(\Delta &lt; 0\)</span>：无交点</li>
+<li><span class="arithmatex">\(\Delta \ge 0\)</span>：取 <span class="arithmatex">\(t = \dfrac{-b \pm \sqrt{\Delta}}{2a}\)</span> 中 <strong>最小的正根</strong></li>
+</ul>
+<h4 id="252-平面">2.5.2 平面<a class="headerlink" href="#252-平面" title="Permanent link">&para;</a></h4>
+<p>设平面过点 <span class="arithmatex">\(\vec p_0\)</span>、法线 <span class="arithmatex">\(\vec n\)</span>：</p>
+<div class="arithmatex">\[
+t = \frac{(\vec p_0 - \vec{o})\cdot\vec{n}}{\vec{d}\cdot\vec{n}}
+\]</div>
+<p><span class="arithmatex">\(\vec d \cdot \vec n = 0\)</span> 时光线与平面平行，无交点</p>
+<h4 id="253-三角形">2.5.3 三角形<a class="headerlink" href="#253-三角形" title="Permanent link">&para;</a></h4>
+<p>用 <strong>Möller–Trumbore</strong> 算法，把光线与三角形的求交转化为解一个线性方程组，直接得到 <span class="arithmatex">\((t, u, v)\)</span>，其中 <span class="arithmatex">\(u, v\)</span> 是重心坐标：</p>
+<ul>
+<li><span class="arithmatex">\(u \ge 0\)</span>、<span class="arithmatex">\(v \ge 0\)</span>、<span class="arithmatex">\(u + v \le 1\)</span> 时交点落在三角形内部</li>
+<li>一次求解同时给出深度与重心坐标，是光线追踪里最常用的求交</li>
+</ul>
+<h3 id="26-光线数量与复杂度">2.6 光线数量与复杂度<a class="headerlink" href="#26-光线数量与复杂度" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>光线类型</th>
+<th>每个交点数量</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>主光线</td>
+<td>每像素 1 条</td>
+<td>相机 → 场景</td>
+</tr>
+<tr>
+<td>阴影光线</td>
+<td>每光源 1 条</td>
+<td>可见性判断</td>
+</tr>
+<tr>
+<td>反射光线</td>
+<td>反射材质 1 条</td>
+<td>镜面</td>
+</tr>
+<tr>
+<td>折射光线</td>
+<td>透明材质 1 条</td>
+<td>折射</td>
+</tr>
+</tbody>
+</table>
+<p>光线总数随递归深度**指数增长**，所以必须限制深度（通常 5～10 层）。此外每条光线都要与所有物体求交，<span class="arithmatex">\(O(\text{光线数} \times \text{物体数})\)</span> 在复杂场景下不可接受——后续要引入 <strong>BVH 等加速结构</strong>，把求交降到 <span class="arithmatex">\(O(\log n)\)</span></p>
+<h3 id="27-Whitted-模型的局限">2.7 Whitted 模型的局限<a class="headerlink" href="#27-Whitted-模型的局限" title="Permanent link">&para;</a></h3>
+<p>Whitted 是 <strong>经验模型</strong>，只处理“镜面”与“直接光”：</p>
+<ul>
+<li><strong>硬阴影</strong>：光源被当作点，没有半影</li>
+<li><strong>完美镜面</strong>：反射光线只有一条，无法表达模糊反射（粗糙金属）</li>
+<li><strong>无漫反射全局光照</strong>：墙面反光、颜色渗透（color bleeding）都表现不出来</li>
+<li><strong>能量不守恒</strong>：反射系数与折射系数可以随意设</li>
+<li><strong>无分布式光线</strong>：无法做软阴影、景深、运动模糊</li>
+</ul>
+<p>真正的物理正确解法是 <strong>渲染方程</strong> 与 Monte Carlo 积分（路径追踪），Whitted 相当于它的一个极简近似：只保留了“直接光照 + 镜面 + 折射”三条离散路径</p>
+<h3 id="28-常见错误">2.8 常见错误<a class="headerlink" href="#28-常见错误" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>交点不沿法线偏移</strong>：光线打到自身表面，出现黑点或全黑</li>
+<li><strong><code>MAX_DEPTH</code> 过大或缺失</strong>：光线数指数爆炸，渲染时间失控</li>
+<li><strong>法线方向搞错</strong>：折射/反射公式默认 <span class="arithmatex">\(\vec n\)</span> 朝外，入射面内外需翻转法线</li>
+<li><strong>忽略全内反射</strong>：<span class="arithmatex">\(\sin\theta_t &gt; 1\)</span> 时仍计算折射，得到 NaN 或错误方向</li>
+<li><strong>方向向量未归一化</strong>：求交公式与折射公式都假设 <span class="arithmatex">\(\vec d\)</span> 是单位向量</li>
+<li><strong>取交点取到负根</strong>：<span class="arithmatex">\(t &lt; 0\)</span> 表示交点在光线背后，必须排除</li>
+</ul>
+<h2 id="3-Bounding-Volumes">3 Bounding Volumes<a class="headerlink" href="#3-Bounding-Volumes" title="Permanent link">&para;</a></h2>
+<h3 id="31-为什么需要包围体">3.1 为什么需要包围体<a class="headerlink" href="#31-为什么需要包围体" title="Permanent link">&para;</a></h3>
+<p>一条光线要判断“是否打到场景”，最直接的办法是遍历所有物体求交：<span class="arithmatex">\(O(n)\)</span></p>
+<ul>
+<li>场景有 <span class="arithmatex">\(10^6\)</span> 个三角形、每条光线都要全部测一遍 → 完全不可行</li>
+<li>绝大多数物体其实离光线很远，这条光线的求交工作全是浪费</li>
+</ul>
+<p><strong>包围体（bounding volume）</strong> 的核心思想非常朴素：</p>
+<blockquote>
+<p>用一个 <strong>简单的几何体</strong> 把复杂物体包起来，先测这条简单几何体；若光线连它都没打到，就可以 <strong>直接排除</strong> 里面成百上千个三角形</p>
+</blockquote>
+<p>这是一种 <strong>保守（conservative）</strong> 的判定：包围体只会“多包”，绝不“漏包”</p>
+<ul>
+<li>光线与包围体不相交 → 一定不与物体相交（可以安全跳过）</li>
+<li>光线与包围体相交 → 可能相交，需要继续测物体本身</li>
+</ul>
+<h3 id="32-AABB轴对齐包围盒">3.2 AABB：轴对齐包围盒<a class="headerlink" href="#32-AABB轴对齐包围盒" title="Permanent link">&para;</a></h3>
+<p>最常用的包围体是 <strong>轴对齐包围盒（Axis-Aligned Bounding Box, AABB）</strong>：三条棱平行于坐标轴</p>
+<div class="arithmatex">\[
+[x_{\min}, x_{\max}] \times [y_{\min}, y_{\max}] \times [z_{\min}, z_{\max}]
+\]</div>
+<p>它由两个点完全确定：<span class="arithmatex">\(\vec{p}_{\min}\)</span> 与 <span class="arithmatex">\(\vec{p}_{\max}\)</span></p>
+<p>为什么工程上偏爱 AABB：</p>
+<table>
+<thead>
+<tr>
+<th>包围体</th>
+<th>求交代价</th>
+<th>包围紧度</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>球</td>
+<td>一次二次方程</td>
+<td>松</td>
+<td>计算最便宜，但贴不紧长条物体</td>
+</tr>
+<tr>
+<td>AABB</td>
+<td>三次 1D 区间求交</td>
+<td>中</td>
+<td>轴对齐使计算极简，最常用</td>
+</tr>
+<tr>
+<td>OBB（有向包围盒）</td>
+<td>需要坐标变换</td>
+<td>紧</td>
+<td>质量好但代价高</td>
+</tr>
+<tr>
+<td>凸包</td>
+<td>多平面求交</td>
+<td>最紧</td>
+<td>太贵，仅特殊场合</td>
+</tr>
+</tbody>
+</table>
+<p>关键点：<strong>AABB 不随物体旋转</strong>——物体转了，包围盒要重新算（通常取变换后 8 个角点的 min/max），所以盒会“变松”，这是换取计算速度的代价</p>
+<h3 id="33-用-slab-法求交">3.3 用 slab 法求交<a class="headerlink" href="#33-用-slab-法求交" title="Permanent link">&para;</a></h3>
+<p>将 AABB 看成三个 <strong>slab（板）</strong> 的交集：每个方向上一个无限延伸的板</p>
+<p>判断光线 <span class="arithmatex">\(\vec{o} + t\vec{d}\)</span>（<span class="arithmatex">\(t \ge 0\)</span>）是否与盒子相交，就是 <strong>求三个 1D 区间求交的交集</strong></p>
+<p>对 <span class="arithmatex">\(x\)</span> 轴：</p>
+<ul>
+<li><span class="arithmatex">\(d_x &gt; 0\)</span>：<span class="arithmatex">\(t_1 = \dfrac{x_{\min} - o_x}{d_x}\)</span>，<span class="arithmatex">\(t_2 = \dfrac{x_{\max} - o_x}{d_x}\)</span></li>
+<li><span class="arithmatex">\(d_x &lt; 0\)</span>：两者交换</li>
+<li><span class="arithmatex">\(d_x = 0\)</span>：光线平行于该板，只需检查 <span class="arithmatex">\(o_x\)</span> 是否落在 <span class="arithmatex">\([x_{\min}, x_{\max}]\)</span> 内</li>
+</ul>
+<p>于是光线进入/离开盒子的参数区间为</p>
+<div class="arithmatex">\[
+t_{enter} = \max(t_{1x}, t_{1y}, t_{1z}),\qquad
+t_{exit} = \min(t_{2x}, t_{2y}, t_{2z})
+\]</div>
+<p><strong>相交的充要条件</strong>：</p>
+<div class="arithmatex">\[
+t_{enter} \le t_{exit}\quad\text{且}\quad t_{exit} \ge 0
+\]</div>
+<ul>
+<li><span class="arithmatex">\(t_{enter} &gt; t_{exit}\)</span>：三个区间没有公共部分，光线从盒子旁边掠过</li>
+<li><span class="arithmatex">\(t_{exit} &lt; 0\)</span>：盒子整体在光线背后（相机在盒外且盒子在身后）</li>
+<li>若 <span class="arithmatex">\(t_{enter} &lt; 0 &lt; t_{exit}\)</span>，说明光线的**起点在盒子内部**，同样算相交</li>
+</ul>
+<p>完整实现：</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>tmin = -inf, tmax = +inf
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>for axis in {x, y, z}:
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>    if |d[axis]| &lt; eps:                      // 平行于 slab
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>        if o[axis] &lt; p_min[axis] or o[axis] &gt; p_max[axis]:
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>            return false
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>        continue
+</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>    t1 = (p_min[axis] - o[axis]) / d[axis]
+</span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>    t2 = (p_max[axis] - o[axis]) / d[axis]
+</span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a>    if t1 &gt; t2: swap(t1, t2)
+</span><span id="__span-1-10"><a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a>    tmin = max(tmin, t1)
+</span><span id="__span-1-11"><a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a>    tmax = min(tmax, t2)
+</span><span id="__span-1-12"><a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a>    if tmin &gt; tmax: return false             // 提前退出
+</span><span id="__span-1-13"><a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a>return tmax &gt;= 0
+</span></code></pre></div>
+<h3 id="34-一次具体计算">3.4 一次具体计算<a class="headerlink" href="#34-一次具体计算" title="Permanent link">&para;</a></h3>
+<p>光线从 <span class="arithmatex">\(\vec{o} = (0, 0, 0)\)</span> 沿 <span class="arithmatex">\(\vec{d} = (1, 0, 0)\)</span> 前进，盒子为 <span class="arithmatex">\([2, 4] \times [-1, 1] \times [-1, 1]\)</span></p>
+<ul>
+<li><span class="arithmatex">\(x\)</span> 轴：<span class="arithmatex">\(t_1 = 2\)</span>，<span class="arithmatex">\(t_2 = 4\)</span></li>
+<li><span class="arithmatex">\(y\)</span> 轴：<span class="arithmatex">\(d_y = 0\)</span>，且 <span class="arithmatex">\(o_y = 0 \in [-1, 1]\)</span>，跳过</li>
+<li><span class="arithmatex">\(z\)</span> 轴：<span class="arithmatex">\(d_z = 0\)</span>，且 <span class="arithmatex">\(o_z = 0 \in [-1, 1]\)</span>，跳过</li>
+</ul>
+<p>得到 <span class="arithmatex">\(t_{enter} = 2\)</span>、<span class="arithmatex">\(t_{exit} = 4\)</span>，满足 <span class="arithmatex">\(t_{enter} \le t_{exit}\)</span> 与 <span class="arithmatex">\(t_{exit} \ge 0\)</span>，<strong>相交</strong></p>
+<p>若盒子改为 <span class="arithmatex">\([2, 4] \times [3, 5] \times [-1, 1]\)</span>：<span class="arithmatex">\(y\)</span> 轴平行且 <span class="arithmatex">\(o_y = 0 \notin [3, 5]\)</span>，直接判定不相交</p>
+<h3 id="35-包围盒在渲染中的用途">3.5 包围盒在渲染中的用途<a class="headerlink" href="#35-包围盒在渲染中的用途" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>光线追踪</strong>：每个物体一个 AABB，先测盒再测物体</li>
+<li><strong>BVH / KD-Tree</strong>：把包围盒组织成树，进一步把 <span class="arithmatex">\(O(n)\)</span> 降到 <span class="arithmatex">\(O(\log n)\)</span>（下一章内容）</li>
+<li><strong>视锥剔除（frustum culling）</strong>：盒子与视锥不相交就整批跳过</li>
+<li><strong>碰撞检测</strong>：宽阶段（broad phase）先用 AABB 筛掉明显不相交的物体对</li>
+<li><strong>动态场景</strong>：物体的包围盒随变换更新，用来做粗筛</li>
+</ul>
+<h3 id="36-正确性与紧度的折中">3.6 正确性与紧度的折中<a class="headerlink" href="#36-正确性与紧度的折中" title="Permanent link">&para;</a></h3>
+<p>包围盒有两个相互拉扯的指标：</p>
+<ol>
+<li><strong>正确性</strong>：盒必须真的把物体包住（不能漏三角形），否则会出现“该被挡住却没挡住”的漏光</li>
+<li><strong>紧度（tightness）</strong>：盒越贴近物体，越多的光线能被提前排除</li>
+</ol>
+<p>实践中：</p>
+<ul>
+<li>宁可稍微放大一点，也不要漏包（浮点误差很危险）</li>
+<li>对长条形物体，AABB 会明显偏大，可用 OBB 或直接把物体拆成几个小块分别包围</li>
+<li>动态物体每帧重算 AABB 的成本不能忽略，常见做法是“上一帧的盒 + 速度预测”</li>
+</ul>
+<h3 id="37-常见错误">3.7 常见错误<a class="headerlink" href="#37-常见错误" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>忽略 <span class="arithmatex">\(t\)</span> 的方向</strong>：<span class="arithmatex">\(t_{enter}\)</span>、<span class="arithmatex">\(t_{exit}\)</span> 可能为负，若不检查 <span class="arithmatex">\(t_{exit} \ge 0\)</span>，会把身后的盒子判成命中</li>
+<li><strong>除零崩溃</strong>：<span class="arithmatex">\(d_x = 0\)</span> 时直接除以 0，必须先做“平行”分支处理（或用 <span class="arithmatex">\(1/0 = \infty\)</span> 的 IEEE 技巧配合 min/max）</li>
+<li><strong>方向为负时忘记交换 <span class="arithmatex">\(t_1, t_2\)</span></strong>：会导致 <span class="arithmatex">\(t_{enter} &gt; t_{exit}\)</span>，大量误判为不相交</li>
+<li><strong>盒没包含全部顶点</strong>：盒必须由 <strong>变换后的全部顶点</strong> 计算，蒙皮/形变之后要重新求 min/max，否则会漏包</li>
+<li><strong>把 AABB 当作随物体旋转</strong>：AABB 的轴是固定的，物体旋转后盒必须重算，否则会漏包</li>
+<li><strong>紧到浮点误差</strong>：恰好相切的情况可能被误判，通常需要留一点 epsilon</li>
+</ul>
 
 
 
@@ -17630,7 +18598,7 @@ V(p) = \frac{1}{N}\sum_{k=1}^{N} \Big[\, d(p) \le z_{map}(p' + \Delta_k) + \vare
     <span class="md-icon" title="最后更新">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="2026年12月11日 04:32:35 UTC">2026年12月11日</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="2026年12月14日 11:16:17 UTC">2026年12月14日</span>
   </span>
 
     
@@ -17762,13 +18730,13 @@ V(p) = \frac{1}{N}\sum_{k=1}^{N} \Big[\, d(p) \le z_{map}(p' + \Delta_k) + \vare
         
         
           
-          <a href="../../demo/" class="md-footer__link md-footer__link--next" aria-label="下一页: demo">
+          <a href="../ch14/" class="md-footer__link md-footer__link--next" aria-label="下一页: 14 Ray Tracing 2">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 下一页
               </span>
               <div class="md-ellipsis">
-                demo
+                14 Ray Tracing 2
               </div>
             </div>
             <div class="md-footer__button md-icon">
