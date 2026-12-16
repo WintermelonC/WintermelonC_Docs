@@ -396,7 +396,10 @@ nav:
           - UCharacterMovementComponent: application/unreal_engine/game_framework/core_game_framework/character_movement_component.md
         - 实体组件与能力系统:
           - GAS: application/unreal_engine/game_framework/entity_component/gas.md
-      # - 优化、工具链与发布:
+      - 优化、工具链与发布:
+        - 图形与渲染优化:
+          - PSO: application/unreal_engine/optimization/graphic_optimization/pso.md
+          - PSO 收集流程: application/unreal_engine/optimization/graphic_optimization/pso_collection.md
       - UE5 蓝图入门:
         - 蓝图基础: application/unreal_engine/blueprint/blueprint_basic.md
         - 蓝图实战: application/unreal_engine/blueprint/blueprint_practice.md
